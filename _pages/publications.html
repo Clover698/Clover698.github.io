@@ -20,10 +20,18 @@ author_profile: true
 </style>
 
 <div class="publication-list">
-  {% for post in site.publications reversed %}
+  {% assign pubs = site.publications | reverse %}
+  {% assign pinned_pubs = pubs | where: "pinned", true %}
+  {% assign other_pubs = pubs | where_exp: "p", "p.pinned != true" %}
+  {% assign ordered_pubs = pinned_pubs | concat: other_pubs %}
+  {% for post in ordered_pubs %}
     <div class="pub-item">
       <div class="pub-title">
-        <a href="{{ post.link | default: post.url }}">{{ post.title }}</a>
+        {% if post.link %}
+          <a href="{{ post.link }}">{{ post.title }}</a>
+        {% else %}
+          {{ post.title }}
+        {% endif %}
       </div>
       <div class="pub-excerpt">
         {{ post.excerpt }}
