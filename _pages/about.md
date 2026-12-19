@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a 5th-year Ph.D. student in **Electronics Engineering at National Taiwan University (NTU)** and currently a **Visiting Scholar at Purdue University** (Computer Science). 
+I was a Ph.D. student in **Electronics Engineering at National Taiwan University (NTU)** and a one-year **Visiting Scholar at Purdue University** (Computer Science). I am currently a **Computer Vision Algorithm Engineer at MediaTek**.
 
 My research focuses on **Efficient AI** and **Machine Unlearning**. Specifically, I work on:
 * **Model Compression:** Quantization and Pruning for Vision Models.
