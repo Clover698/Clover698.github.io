@@ -11,14 +11,15 @@ redirect_from:
 
 ## Education
 * **Ph.D. in Electronics Engineering (IC & Systems)**
-  * National Taiwan University (NTU), 2021 – Present
+  * National Taiwan University (NTU), 2021 – 2026
 * **B.S. in Electrical Engineering**
   * National Taiwan University (NTU), 2017 – 2021
 
 ## Experience
+* **Computer Vision Algorithm Engineer**, MediaTek (Sep 2026 - Present)
 * **Visiting Scholar**, Purdue University (Aug 2025 - Jul 2026)
   * Focus on semi-parametric models and machine unlearning to enhance AI privacy.
-* **Doctoral Research - Industrial-Academic Cooperation**, NTU (Jun 2021 - Present)
+* **Doctoral Research - Industrial-Academic Cooperation**, NTU (Jun 2021 - Aug 2026)
   * (Novatek) Enhance vision model efficiency via model compression, including CNNs, ViTs, DMs, and VAR. 
   * (ASUS) Diffusion-based Photo Editing specifically optimized for mobile devices.
 
